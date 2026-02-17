@@ -1,0 +1,9 @@
+app:
+  name: jobsvc
+  env: dev
+
+scheduler:
+  timezone: Europe/Paris
+
+backend:
+  type: apscheduler

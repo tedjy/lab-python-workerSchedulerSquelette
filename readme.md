@@ -23,3 +23,17 @@ pip install pytest
 - Celery (broker/worker)
 - RQ (Redis Queue)
 - Cron (via `run-job` + logs)
+
+daily_scrape → récupérer des données (scraping / API)
+
+etl → transformer / nettoyer / normaliser (JSON, CSV, DB)
+
+backup → sauvegarder tes fichiers / ta base (rotation, archivage)
+
+monitoring → vérifier l’état (réseau, services, alertes, healthcheck)
+
+indexing (à ajouter) → régénérer des embeddings (PGVector/Chroma) après mise à jour des données
+
+cleanup (à ajouter) → nettoyer des fichiers temporaires / logs
+
+reporting (à ajouter) → générer un rapport quotidien (stats, erreurs, volumes…)
